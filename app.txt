@@ -1,1 +1,2 @@
-Hello from menu
+Hello from main
+menu greeting accepted
